@@ -56,9 +56,8 @@ A possible future improvement would be to implement an automatic model-selection
 Este proyecto analiza y realiza el plegado de una curva de luz de un púlsar utilizando Python, NumPy, Matplotlib y SciPy. El código permite procesar hasta 1.000 períodos, con 1.000 puntos de datos por período (1.000.000 de puntos de datos en total).
 ## Importante: Requisitos del conjunto de datos
 **EL ARCHIVO DE DATOS DEBE TENER EL SIGUIENTE NOMBRE Y FORMATO: datos_C_curvaluz_Pulsar.csv.**
-  
-> [CUIDADO!]
 
+> [!CUIDADO!]
 > El conjunto de datos original (archivo CSV con 1.000.000 de puntos de datos) no está incluido en este repositorio debido a su tamaño. Los datos fueron proporcionados por separado para la asignatura. Para ejecutar el análisis, es necesario disponer del archivo original con el nombre exacto especificado anteriormente.
 
 ## Descripción del proyecto
