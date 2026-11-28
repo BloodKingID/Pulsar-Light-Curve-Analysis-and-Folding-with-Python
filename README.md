@@ -50,7 +50,9 @@ A possible future improvement would be to implement an automatic model-selection
 - Matplotlib
 - SciPy
 - LaTeX
-## Análisis de curva de luz de púlsar mediante Python: plegado y ajuste de modelos
+
+  
+## Análisis de curva de luz de púlsar mediante Python: plegado y ajuste de modelos (SPA)
 Este proyecto analiza y realiza el plegado de una curva de luz de un púlsar utilizando Python, NumPy, Matplotlib y SciPy. El código permite procesar hasta 1.000 períodos, con 1.000 puntos de datos por período (1.000.000 de puntos de datos en total).
 ## Importante: Requisitos del conjunto de datos
 **EL ARCHIVO DE DATOS DEBE TENER EL SIGUIENTE NOMBRE Y FORMATO: datos_C_curvaluz_Pulsar.csv.**
